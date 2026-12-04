@@ -1,4 +1,4 @@
-# Composio App Research Pipeline
+# App Research Pipeline
 
 An evidence-led research pipeline evaluating API and agent-integration readiness across 100 SaaS applications in 10 categories.
 
