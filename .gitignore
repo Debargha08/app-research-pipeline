@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environments and secrets
+.venv/
+venv/
+.env
+.env.*
+
+# Editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Backups
+*.bak
+*.bak2
+*.pre_*
+*.safety_*
+
+# Temporary files
+*.tmp
+*.log
+cache/
+
+# Raw discovery and verification archives
+data/source_candidates.csv
+data/verified_sources.csv
+data/discovery_attempts.csv
+data/search_failures.csv
+
+# Experimental and backup datasets
+data/*.bak
+data/*.bak2
+data/*.pre_*
+data/*.safety_*
+data/first_pass_research_v2_*.csv
+data/first_pass_research_v2_*.jsonl
+data/human_reviewed_research.csv
+data/human_reviewed_research.jsonl
+
+# Portfolio-safe datasets
+!data/first_pass_research_v2_consolidated_100_20261202.csv
+!data/first_pass_research_v2_consolidated_100_20261202.jsonl
+!data/human_reviewed_research_public.csv
+!data/manual_review_first5.csv
+!data/manual_evidence.csv
+!data/reconciliation_audit.csv
+!data/first_pass_research_v2_consolidated_100_20261202.jsonl
